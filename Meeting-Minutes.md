@@ -11,38 +11,7 @@ The meeting was from 1:15pm until around 1:45pm. All team members were present. 
 ## 21st of September
 
 
-Christa:
-* Reviewed the user stories of Brokers and Systems Administrators 
-* Reviewed the user stories of Homebuyers and Property Owners and added details following remarks from the TA 
-* Participated in the presentation of the overall progress of the team to the TA
-* Discussed about the tasks to be done by the next meeting and agreed to a Zoom meeting 
 
-Jenisha:
-* Wrote 3 acceptance criteria regarding the CRUD operations for the system administrators 
-* Reviewed the 4 user stories 
-* Participated in the presentation of the overall progress of the team to the TA
-* Discussed about the tasks to be done by the next meeting and agreed to a Zoom meeting 
 
-Veronique:
-* Wrote 3 acceptance criteria regarding the CRUD operations for the system administrators 
-* Reviewed the 4 user stories 
-* Participated in the presentation of the overall progress of the team to the TA
-* Discussed about the tasks to be done by the next meeting and agreed to a Zoom meeting 
 
-Oviya:
-* Reviewed the user stories of Homebuyers and Property Owners
-* Reviewed the user stories of Brokers and Systems Administrators and added details following remarks from the TA 
-* Participated in the presentation of the overall progress of the team to the TA
-* Discussed about the tasks to be done by the next meeting and agreed to a Zoom meeting 
 
-Midhurshaan:
-* Reviewed the user stories of Homebuyers and Property Owners
-* Reviewed the user stories of Brokers and Systems Administrators and added details following remarks from the TA 
-* Participated in the presentation of the overall progress of the team to the TA
-* Discussed about the tasks to be done by the next meeting and agreed to a Zoom meeting 
-
-Jose: 
-* Reviewed the user stories of Brokers and Systems Administrators 
-* Reviewed the user stories of Homebuyers and Property Owners and added details following remarks from the TA 
-* Participated in the presentation of the overall progress of the team to the TA
-* Discussed about the tasks to be done by the next meeting and agreed to a Zoom meeting 
